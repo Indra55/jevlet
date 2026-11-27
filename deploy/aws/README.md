@@ -24,8 +24,8 @@ Load a passphrase-protected key into your SSH agent before running the script.
 Run from a Linux checkout with Bash, Git, OpenSSH, Python 3, and curl.
 
 ```sh
-git clone https://github.com/Indra55/dl_project.git
-cd dl_project
+git clone https://github.com/Indra55/jevlet.git
+cd jevlet
 cp deploy/aws/config.example deploy/aws/production.local
 chmod 600 deploy/aws/production.local
 ${EDITOR:-nano} deploy/aws/production.local
