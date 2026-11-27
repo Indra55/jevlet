@@ -1,0 +1,20 @@
+services:
+  lab:
+    build:
+      context: ../..
+      dockerfile: deploy/aws/jevlet.Dockerfile
+    restart: unless-stopped
+    environment:
+      CHECKPOINT_NAME: ${CHECKPOINT_NAME:?required}
+      JEVLET_THREADS: ${JEVLET_THREADS:-2}
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - ../../.model/checkpoints:/checkpoints:ro
+      - ../../.model/results:/app/results:ro
+    healthcheck:
+      test: [CMD, python, -c, "from urllib.request import urlopen; urlopen('http://127.0.0.1:8080/api/info', timeout=5).close()"]
+      start_period: 45s
+      interval: 5s
+      timeout: 6s
+      retries: 24

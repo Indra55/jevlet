@@ -52,6 +52,10 @@ See [the multi-label guide](docs/MULTILABEL.md) for reproducible data splits,
 measured artifacts, API examples, limitations, and verification. These are
 candidate-based emotion predictions, not a multi-intent banking benchmark.
 
+## AWS deployment
+
+[Deploy on EC2 with Cloudflare DNS and Certbot](deploy/aws/README.md).
+
 ## Explore the local dashboard
 
 After training, launch **Jevlet Lab**, a custom browser dashboard with five live

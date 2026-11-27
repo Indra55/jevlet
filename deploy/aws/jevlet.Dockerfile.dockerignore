@@ -1,0 +1,10 @@
+**
+!pyproject.toml
+!config.yaml
+!src/
+!src/**
+!deploy/
+!deploy/aws/
+!deploy/aws/serve.py
+**/__pycache__
+**/*.egg-info

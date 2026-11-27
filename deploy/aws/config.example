@@ -1,0 +1,19 @@
+# Copy to a private file, chmod 600, and fill in the empty values.
+# Literal NAME=value lines. Leave values unquoted.
+AWS_REGION=ap-south-1
+STACK_NAME=jevlet-production
+SSH_KEY_NAME=jevlet-deploy
+SSH_PRIVATE_KEY=
+ADMIN_CIDR=
+INSTANCE_TYPE=t3.medium
+DISK_GIB=40
+DNS_ZONE=hitanshu.xyz
+APP_HOST=jevlet.hitanshu.xyz
+ACME_EMAIL=
+CLOUDFLARE_API_TOKEN=
+OPERATOR_USER=operator
+OPERATOR_PASSWORD=
+# Leave blank to use checkpoints/multilabel-banking in this checkout.
+CHECKPOINT_DIR=
+JEVLET_RESULTS_FILE=
+JEVLET_THREADS=2
